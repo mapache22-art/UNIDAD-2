@@ -1,0 +1,45 @@
+<div style="padding: 40px; max-width: 1200px; margin: 0 auto; font-family: sans-serif;">
+  
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+    <div>
+      <h1 style="margin: 0; color: #ffffff;">Mis Actividades</h1>
+      <p style="margin: 5px 0 0 0; color: #94a3b8; font-size: 14px;">Control de tareas locales</p>
+    </div>
+    <button class="btn-primary" style="padding: 8px 16px; font-size: 14px;">+ Nueva Tarea</button>
+  </div>
+
+  <!-- Rejilla automática de 3 columnas -->
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px;">
+    
+    <!-- Tarjeta de ejemplo 1 -->
+    <div class="card-container" style="padding: 24px; display: flex; flex-direction: column; justify-content: space-between; min-height: 180px; box-sizing: border-box;">
+      <div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 12px;">
+          <span style="background-color: rgba(16, 185, 129, 0.1); color: #10b981; padding: 4px 10px; border-radius: 99px; font-size: 12px; font-weight: 600;">COMPLETED</span>
+        </div>
+        <h3 style="margin: 0 0 8px 0; color: #ffffff;">Configurar Proyecto</h3>
+        <p style="margin: 0; color: #94a3b8; font-size: 14px; line-height: 1.5;">Realizar configuración inicial del entorno local.</p>
+      </div>
+      <div style="margin-top: 20px; display: flex; justify-content: flex-end; gap: 10px; border-top: 1px solid #1f2937; padding-top: 15px;">
+        <button style="background: none; border: none; color: #94a3b8; cursor: pointer; font-size: 13px;">Editar</button>
+        <button style="background: none; border: none; color: #ef4444; cursor: pointer; font-size: 13px;">Eliminar</button>
+      </div>
+    </div>
+
+    <!-- Tarjeta de ejemplo 2 -->
+    <div class="card-container" style="padding: 24px; display: flex; flex-direction: column; justify-content: space-between; min-height: 180px; box-sizing: border-box;">
+      <div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 12px;">
+          <span style="background-color: rgba(245, 158, 11, 0.1); color: #f59e0b; padding: 4px 10px; border-radius: 99px; font-size: 12px; font-weight: 600;">PENDING</span>
+        </div>
+        <h3 style="margin: 0 0 8px 0; color: #ffffff;">Sincronizar Repositorio</h3>
+        <p style="margin: 0; color: #94a3b8; font-size: 14px; line-height: 1.5;">Limpiar las carpetas duplicadas y asegurar el despliegue.</p>
+      </div>
+      <div style="margin-top: 20px; display: flex; justify-content: flex-end; gap: 10px; border-top: 1px solid #1f2937; padding-top: 15px;">
+        <button style="background: none; border: none; color: #94a3b8; cursor: pointer; font-size: 13px;">Editar</button>
+        <button style="background: none; border: none; color: #ef4444; cursor: pointer; font-size: 13px;">Eliminar</button>
+      </div>
+    </div>
+
+  </div>
+</div>

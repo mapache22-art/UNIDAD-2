@@ -69,6 +69,47 @@
 }
 
 .btn-create-outline {
-  border-color: var(--blue) !important;
-  color: #a9c6ec !important;
+  border-color: var(--cyan, var(--blue)) !important;
+  color: var(--cyan-strong, #a9c6ec) !important;
+}
+
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.task-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 180px;
+  box-sizing: border-box;
+
+  h3 {
+    margin: 0 0 8px;
+  }
+}
+
+.task-card-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.task-card-desc {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: initial;
+  max-width: none;
+}
+
+.task-card-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  border-top: 1px solid var(--border-soft, var(--border));
+  padding-top: 15px;
 }

@@ -1,0 +1,45 @@
+<div class="page-container">
+  <div class="page-header">
+    <div>
+      <h1>Usuarios</h1>
+      <p class="page-subtitle">Administración de cuentas</p>
+    </div>
+    <button mat-flat-button class="btn-create" (click)="onCreate()">
+      + Nuevo Usuario
+    </button>
+  </div>
+
+  @if (loading()) {
+    <div class="loading-box">
+      <mat-spinner diameter="40"></mat-spinner>
+    </div>
+  } @else if (users().length === 0) {
+    <div class="empty-state">
+      <mat-icon>group</mat-icon>
+      <p>No hay usuarios todavía.</p>
+      <button mat-stroked-button class="btn-create-outline" (click)="onCreate()">
+        Crear el primer usuario
+      </button>
+    </div>
+  } @else {
+    <div class="task-grid">
+      @for (user of users(); track user.id) {
+        <div class="card-container task-card">
+          <div>
+            <div class="task-card-top">
+              <span class="status-chip" [ngClass]="roleClass(user.role)">
+                {{ getRoleLabel(user.role) }}
+              </span>
+            </div>
+            <h3>{{ user.name }}</h3>
+            <p class="description-cell task-card-desc">{{ user.email }}</p>
+          </div>
+          <div class="task-card-actions">
+            <button mat-button class="btn-edit" (click)="onEdit(user)">Editar</button>
+            <button mat-button class="btn-delete" (click)="onDelete(user)">Eliminar</button>
+          </div>
+        </div>
+      }
+    </div>
+  }
+</div>

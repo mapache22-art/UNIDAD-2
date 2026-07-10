@@ -1,4 +1,5 @@
 import { Component, inject, signal } from '@angular/core';
+import { NgClass } from '@angular/common';
 import { MatTableModule } from '@angular/material/table';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
@@ -14,6 +15,7 @@ import { TaskDialogComponent } from '../task-dialog/task-dialog.component';
   selector: 'app-task-list',
   standalone: true,
   imports: [
+    NgClass,
     MatTableModule,
     MatButtonModule,
     MatIconModule,
